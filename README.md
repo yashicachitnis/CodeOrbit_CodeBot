@@ -49,7 +49,7 @@ option is shown.
 Clone the repository:
 
 ``` bash
-git clone (YOUR_GITHUB_REPOSITORY_URL](https://github.com/yashicachitnis/CodeOrbit_CodeBot/edit/main/README.md)
+git clone https://github.com/yashicachitnis/CodeOrbit_CodeBot/edit/main/README.md
 ```
 
 Or download the repository as a ZIP file from GitHub and extract it.
