@@ -88,9 +88,9 @@ those features.
 
 ## GitHub Repository
 
-**Repository link:** YOUR_GITHUB_REPOSITORY_URL
+**Repository link:** https://github.com/yashicachitnis/CodeOrbit_CodeBot/edit/main/README.md
 
-> Replace `YOUR_GITHUB_REPOSITORY_URL` with the actual URL of your
+
 > GitHub repository before submitting the project.
 
 ## Internship
